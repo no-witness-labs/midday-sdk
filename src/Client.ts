@@ -27,13 +27,13 @@
  */
 
 import { Context, Data, Duration, Effect, Layer, Scope } from 'effect';
-import { createLedger9WalletProvider } from '@midnight-ntwrk/midnight-js-types';
+import { createLedger9WalletProvider } from '@midnightntwrk/midnight-js-types';
 import type {
   MidnightConfig,
   WalletProvider,
   MidnightProvider,
   PrivateStateProvider,
-} from '@midnight-ntwrk/midnight-js-types';
+} from '@midnightntwrk/midnight-js-types';
 
 import * as Config from './Config.js';
 import * as Contract from './Contract.js';

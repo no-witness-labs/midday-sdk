@@ -1,5 +1,5 @@
 import * as ledger from '@midnightntwrk/ledger-v9';
-import { LedgerTransaction, type UnboundTx } from '@midnight-ntwrk/midnight-js-types';
+import { LedgerTransaction, type UnboundTx } from '@midnightntwrk/midnight-js-types';
 
 /** A real ledger 9 Unbound handle, built offline: an empty intent proves with no circuits. */
 export async function unboundHandle(): Promise<UnboundTx> {

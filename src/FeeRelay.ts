@@ -10,7 +10,7 @@
  * @module
  */
 
-import { createLedger9MidnightProvider, type MidnightProvider } from '@midnight-ntwrk/midnight-js-types';
+import { createLedger9MidnightProvider, type MidnightProvider } from '@midnightntwrk/midnight-js-types';
 
 import { bytesToHex } from './Utils.js';
 

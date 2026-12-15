@@ -6,7 +6,7 @@
  */
 
 import { Context, Data } from 'effect';
-import { indexerPublicDataProvider } from '@midnight-ntwrk/midnight-js-indexer-public-data-provider';
+import { indexerPublicDataProvider } from '@midnightntwrk/midnight-js-indexer-public-data-provider';
 
 // =============================================================================
 // Types

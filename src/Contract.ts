@@ -29,10 +29,10 @@ import {
   createUnprovenDeployTx,
   submitTxAsync,
   createCircuitCallTxInterface,
-} from '@midnight-ntwrk/midnight-js-contracts';
-import { CompiledContract } from '@midnight-ntwrk/midnight-js-protocol/v9/compact-js';
+} from '@midnightntwrk/midnight-js-contracts';
+import { CompiledContract } from '@midnightntwrk/midnight-js-protocol/v9/compact-js';
 import { ContractState } from '@midnight-ntwrk/compact-runtime';
-import { httpClientProofProvider } from '@midnight-ntwrk/midnight-js-http-client-proof-provider';
+import { httpClientProofProvider } from '@midnightntwrk/midnight-js-http-client-proof-provider';
 import type {
   WalletProvider,
   MidnightConfig,
@@ -41,10 +41,10 @@ import type {
   PrivateStateProvider,
   ProofProvider,
   SerializedContractState,
-} from '@midnight-ntwrk/midnight-js-types';
-import type { ContractStateObservableConfig } from '@midnight-ntwrk/midnight-js-types';
-import { SucceedEntirely } from '@midnight-ntwrk/midnight-js-types';
-import { indexerPublicDataProvider } from '@midnight-ntwrk/midnight-js-indexer-public-data-provider';
+} from '@midnightntwrk/midnight-js-types';
+import type { ContractStateObservableConfig } from '@midnightntwrk/midnight-js-types';
+import { SucceedEntirely } from '@midnightntwrk/midnight-js-types';
+import { indexerPublicDataProvider } from '@midnightntwrk/midnight-js-indexer-public-data-provider';
 
 import { runEffectWithLogging } from './Runtime.js';
 import { DEFAULT_TX_TTL_MS, IndexerQueryTimeoutError } from './Config.js';
@@ -737,7 +737,7 @@ export function loadContractModuleEffect(
 
       if (options.path) {
         const { join } = await import('path');
-        const { NodeZkConfigProvider } = await import('@midnight-ntwrk/midnight-js-node-zk-config-provider');
+        const { NodeZkConfigProvider } = await import('@midnightntwrk/midnight-js-node-zk-config-provider');
 
         const modulePath = join(options.path, 'contract', 'index.js');
         module = await import(/* @vite-ignore */ modulePath);
@@ -1901,7 +1901,7 @@ export async function loadContractModule<T = ContractModule>(
   const { moduleSubdir = 'contract', moduleEntry = 'index.js' } = options;
 
   const { join } = await import('path');
-  const { NodeZkConfigProvider } = await import('@midnight-ntwrk/midnight-js-node-zk-config-provider');
+  const { NodeZkConfigProvider } = await import('@midnightntwrk/midnight-js-node-zk-config-provider');
 
   const modulePath = join(contractPath, moduleSubdir, moduleEntry);
   const module = (await import(/* @vite-ignore */ modulePath)) as T;

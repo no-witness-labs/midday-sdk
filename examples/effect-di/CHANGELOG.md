@@ -1,5 +1,12 @@
 # @examples/effect-di
 
+## 0.0.19
+
+### Patch Changes
+
+- Updated dependencies
+  - @no-witness-labs/midday-sdk@0.8.1
+
 ## 0.0.18
 
 ### Patch Changes

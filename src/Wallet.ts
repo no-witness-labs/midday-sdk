@@ -52,7 +52,7 @@ import {
   type MidnightProvider,
   type UnboundTx,
   type WalletProvider,
-} from '@midnight-ntwrk/midnight-js-types';
+} from '@midnightntwrk/midnight-js-types';
 
 import { DEFAULT_TX_TTL_MS, type NetworkConfig } from './Config.js';
 import { hexToBytes, bytesToHex } from './Utils.js';
@@ -121,7 +121,7 @@ export class LaceTransferError extends Data.TaggedError('LaceTransferError')<{
 
 /**
  * `ledger.Transaction.deserialize` failed on bytes returned by Lace. Typically
- * indicates a serializer/runtime version skew between the SDK's ledger-v8 and
+ * indicates a serializer/runtime version skew between the SDK's ledger-v9 and
  * Lace's. `bytesLength` is the size of the Lace-returned blob.
  *
  * @since 0.6.3
@@ -197,12 +197,12 @@ export const WALLET_SNAPSHOT_VERSION = 1;
  * @category constants
  */
 export const WALLET_SNAPSHOT_PACKAGES: Readonly<Record<string, string>> = {
-  '@midnightntwrk/ledger-v9': '1.0.0',
+  '@midnightntwrk/ledger-v9': '1.0.2',
   '@midnightntwrk/wallet-sdk-abstractions': '3.0.0',
-  '@midnightntwrk/wallet-sdk-dust-wallet': '5.0.0',
-  '@midnightntwrk/wallet-sdk-facade': '5.0.0',
-  '@midnightntwrk/wallet-sdk-shielded': '4.0.0',
-  '@midnightntwrk/wallet-sdk-unshielded-wallet': '4.0.0',
+  '@midnightntwrk/wallet-sdk-dust-wallet': '5.1.0',
+  '@midnightntwrk/wallet-sdk-facade': '5.0.1',
+  '@midnightntwrk/wallet-sdk-shielded': '4.0.1',
+  '@midnightntwrk/wallet-sdk-unshielded-wallet': '4.0.1',
 };
 
 const SNAPSHOT_FORMAT = 'midday-wallet-snapshot';
