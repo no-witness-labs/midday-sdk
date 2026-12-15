@@ -19,6 +19,11 @@ function zkConfigMiddleware(contractPath: string): Plugin {
     configureServer(server) {
       server.middlewares.use('/zk-config', async (req, res, next) => {
         const url = req.url || '';
+        if (url === '/compiler/contract-info.json') {
+          res.setHeader('Content-Type', 'application/json');
+          await readFile(resolve(contractPath, 'compiler/contract-info.json')).then((data) => res.end(data), next);
+          return;
+        }
         // Match pattern: /{circuitId}/{type}
         // Use (.+) not ([^/]+) — built-in circuits have multi-segment IDs
         // like midnight/zswap/output, midnight/zswap/input, etc.

@@ -1,5 +1,11 @@
 # @no-witness-labs/midday-sdk
 
+## 0.8.1
+
+### Patch Changes
+
+- Update to Midnight.js 5.0.3, ledger-v9 1.0.2, onchain-runtime-v4 4.0.2, Wallet SDK 2.0.1 and proof server 9.0.2. This fixes single-DUST-spend and shielded change rejections and state decoding after map writes. Existing Compact 0.36.0 artifacts still work. New builds use 0.36.1. Use Node.js 22.12 or later and point the proof provider at the final URL because it now refuses redirects.
+
 ## 0.8.0
 
 ### Minor Changes

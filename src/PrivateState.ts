@@ -33,12 +33,12 @@ import type {
   ExportSigningKeysOptions,
   ImportSigningKeysOptions,
   ImportSigningKeysResult,
-} from '@midnight-ntwrk/midnight-js-types';
+} from '@midnightntwrk/midnight-js-types';
 import {
   levelPrivateStateProvider,
   type PrivateStoragePasswordProvider,
-} from '@midnight-ntwrk/midnight-js-level-private-state-provider';
-import { validatePassword } from '@midnight-ntwrk/midnight-js-utils';
+} from '@midnightntwrk/midnight-js-level-private-state-provider';
+import { validatePassword } from '@midnightntwrk/midnight-js-utils';
 import { sha256 } from '@noble/hashes/sha2.js';
 
 // =============================================================================

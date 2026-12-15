@@ -140,7 +140,7 @@ export const DEFAULT_INDEXER_CONFIG: Required<IndexerConfig> = {
  * @category constants
  */
 export const DEFAULT_PROOF_SERVER_CONFIG: Required<ProofServerConfig> = {
-  image: 'midnightntwrk/proof-server:9.0.1',
+  image: 'midnightntwrk/proof-server:9.0.2',
   port: 6300,
   zkParamsPath: '',
 } as const;

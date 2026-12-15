@@ -7,7 +7,7 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 ## Requirements
 
-- Node.js 22 or higher (`engines` in package.json)
+- Node.js 22.12 or higher (`engines` in package.json)
 - A package manager (pnpm, npm, or yarn)
 
 ## Install the Package
@@ -32,26 +32,20 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 ## Peer Dependencies
 
-`@midnight-ntwrk/compact-runtime` (0.16.0 for the ledger-8 cohort) is a peer dependency: your compiled contracts and the SDK must use the same runtime, so install the version your Compact compiler (0.31.x) targets. If you use the Effect API directly, add `effect` as well:
+Use Compact 0.36.1 for new contracts. Existing Compact 0.36.0 builds also work. The contract and SDK must share the same runtime. Install both peers and add `effect` if you use the Effect API directly.
 
 ```bash
-pnpm add @midnight-ntwrk/compact-runtime@0.16.0 effect
+pnpm add @midnight-ntwrk/compact-runtime@0.21.0 @midnightntwrk/onchain-runtime-v4@4.0.2
 ```
 
-Your install must also resolve a single copy of `@midnight-ntwrk/onchain-runtime-v3`. By default it resolves two (`midnight-js-protocol` pins 3.0.0, `compact-runtime` accepts `^3.0.0` and gets 3.1.2), which breaks contract state decoding with `expected instance of StateValue`. Add the pinned version as a direct dependency (works with pnpm, npm and yarn):
-
-```bash
-pnpm add @midnight-ntwrk/onchain-runtime-v3@3.0.0
-```
-
-or, with pnpm 10+, an override in `pnpm-workspace.yaml` (the `pnpm.overrides` field in `package.json` is ignored there):
+Use `pnpm why @midnightntwrk/onchain-runtime-v4` and `pnpm why @midnightntwrk/ledger-v9` to check for duplicate versions. Multiple copies can cause `expected instance of StateValue` when decoding contract state. If needed, set these overrides in `pnpm-workspace.yaml` for pnpm 10+.
 
 ```yaml
 overrides:
-  "@midnight-ntwrk/onchain-runtime-v3": "3.0.0"
+  "@midnightntwrk/ledger-v9": "1.0.2"
+  "@midnightntwrk/onchain-runtime-v4": "4.0.2"
+  "@midnight-ntwrk/platform-js": "3.0.0"
 ```
-
-`pnpm why @midnight-ntwrk/onchain-runtime-v3` should list exactly one version.
 
 ## TypeScript Configuration
 

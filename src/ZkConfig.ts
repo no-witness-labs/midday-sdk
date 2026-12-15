@@ -28,7 +28,7 @@
  */
 
 import { Context, Data, Effect, Layer } from 'effect';
-import type { ZKConfigProvider } from '@midnight-ntwrk/midnight-js-types';
+import type { ZKConfigProvider } from '@midnightntwrk/midnight-js-types';
 import {
   ZKConfigProvider as ZKConfigProviderBase,
   type ProverKey,
@@ -37,9 +37,9 @@ import {
   createProverKey,
   createVerifierKey,
   createZKIR,
-} from '@midnight-ntwrk/midnight-js-types';
-import { NodeZkConfigProvider } from '@midnight-ntwrk/midnight-js-node-zk-config-provider';
-import { FetchZkConfigProvider } from '@midnight-ntwrk/midnight-js-fetch-zk-config-provider';
+} from '@midnightntwrk/midnight-js-types';
+import { NodeZkConfigProvider } from '@midnightntwrk/midnight-js-node-zk-config-provider';
+import { FetchZkConfigProvider } from '@midnightntwrk/midnight-js-fetch-zk-config-provider';
 
 import { runEffectPromise } from './Runtime.js';
 

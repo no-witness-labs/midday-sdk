@@ -400,19 +400,19 @@ Midday 0.8 targets **ledger 9**. Preview, Preprod and mainnet run it since their
 
 | Network | How to configure | Status |
 |---------|------------------|--------|
-| Local devnet | `NETWORKS.local` / `Cluster.make()` (node 2.1.101, indexer 4.4.101, proof server 9.0.1) | Supported, tested in CI |
+| Local devnet | `NETWORKS.local` / `Cluster.make()` (node 2.1.101, indexer 4.4.101, proof server 9.0.2) | Supported, tested in CI |
 | Preview | `NETWORKS.preview` | Supported |
 | Preprod | `Config.blockfrost('preprod', projectId)` | Supported |
 | Mainnet | `Config.blockfrost('mainnet', projectId)` | Configurable; not tested |
 
-Pinned upstream versions: `@midnight-ntwrk/midnight-js-*` 5.0.0, `compact-runtime` 0.21.0 (peer dependency), `@midnightntwrk/ledger-v9` 1.0.0, wallet SDK 2.0.0 (`@midnightntwrk/wallet-sdk-facade` 5.0.0), Compact compiler 0.36.0. Contracts must be compiled with Compact 0.36.0. Proving needs proof server 9.0.0 or later.
+Midday 0.8.1 uses Node.js 22.12+, `@midnightntwrk/midnight-js-*` 5.0.3, Compact runtime 0.21.0, Wallet SDK 2.0.1 (facade 5.0.1) and proof server 9.0.2. Use the final proof server URL because the HTTP provider rejects redirects. Existing Compact 0.36.0 builds still work. For new builds, run `pnpm exec fetch-compactc --version=0.36.1` followed by `pnpm compile:contracts`.
 
-**Consumer requirement:** your install must resolve a single copy of each protocol package. `midnight-js-protocol` pins `@midnightntwrk/ledger-v9` 1.0.0 and `@midnightntwrk/onchain-runtime-v4` 4.0.0, while `compact-runtime` and the wallet SDK accept caret ranges that resolve newer releases, and two copies break contract state decoding with `expected instance of StateValue`. Pin them with overrides (with pnpm 10 and later they belong in `pnpm-workspace.yaml`):
+**Consumer requirement** — Resolve a single copy of each Ledger 9 protocol package. Duplicate runtimes can break contract state decoding with `expected instance of StateValue`. If needed, pin the following versions in `pnpm-workspace.yaml` for pnpm 10+, or under `pnpm.overrides` in package.json for pnpm 9.
 
 ```yaml
 overrides:
-  "@midnightntwrk/ledger-v9": "1.0.0"
-  "@midnightntwrk/onchain-runtime-v4": "4.0.0"
+  "@midnightntwrk/ledger-v9": "1.0.2"
+  "@midnightntwrk/onchain-runtime-v4": "4.0.2"
   "@midnight-ntwrk/platform-js": "3.0.0"
 ```
 
@@ -420,13 +420,13 @@ Check with `pnpm why @midnightntwrk/onchain-runtime-v4`: exactly one version sho
 
 ## Upgrading to 0.8
 
-- Recompile contracts with Compact 0.36.0 and depend on `@midnight-ntwrk/compact-runtime` 0.21.0. Contracts deployed before a network's ledger 9 fork keep the verifier keys of their old build and are not served by 0.8; deploy them again.
+- When upgrading from Ledger 8, recompile contracts with Compact 0.36.1 and depend on `@midnight-ntwrk/compact-runtime` 0.21.0. Contracts deployed before a network's ledger 9 fork keep the verifier keys of their old build and are not served by 0.8; deploy them again.
 - Serve the `compiler/` directory compactc writes next to `keys/` and `zkir/`. `HttpZkConfigProvider` reads the runtime version from `{baseUrl}/compiler/contract-info.json`.
-- Run proof server 9.0.0 or later and indexer 4.4.0-rc.6 or later.
+- Run proof server 9.0.2 and indexer 4.4.101.
 - `Contract.create` requires `networkId` (and takes `txTtlMs`): midnight-js no longer reads a global network id.
 - Private state is reached per contract through `provider.forContract(address)`; `setContractAddress` is gone and `PrivateState.boundToContract` is removed. `clearAll()` clears every contract.
 - Signing keys are `{ tag: 'schnorr', value }` objects.
-- Wallet providers serve ledger 9 transaction handles (`supportedEras: ['v9']`). Code that calls `walletProvider.balanceTx` or `midnightProvider.submitTx` itself passes `LedgerTransaction` handles from `@midnight-ntwrk/midnight-js-types`. `Wallet.balanceAndFinalize` returns the finalized transaction's bytes.
+- Wallet providers serve ledger 9 transaction handles (`supportedEras: ['v9']`). Code that calls `walletProvider.balanceTx` or `midnightProvider.submitTx` itself passes `LedgerTransaction` handles from `@midnightntwrk/midnight-js-types`. `Wallet.balanceAndFinalize` returns the finalized transaction's bytes.
 - Wallet snapshots are written by wallet SDK 2.0 and cannot be read by 0.7. A 0.7 snapshot is handed to wallet SDK 2.0, which upgrades 1.x states; if it is refused (`WalletSnapshotError`, `'restore-failed'`), sync from the seed without `restoreState`.
 
 ## Upgrading to 0.7
