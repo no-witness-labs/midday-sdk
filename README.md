@@ -396,7 +396,7 @@ import type {
 
 ## Supported Networks and Versions
 
-Midday 0.8 targets **ledger 9**. Preview, Preprod and mainnet run it since their hard forks (mainnet on 6 November 2026, Preprod on 9 November 2026):
+Midday 0.9 targets **ledger 9**. Preview, Preprod and mainnet run it since their hard forks (mainnet on 6 November 2026, Preprod on 9 November 2026):
 
 | Network | How to configure | Status |
 |---------|------------------|--------|
@@ -405,7 +405,7 @@ Midday 0.8 targets **ledger 9**. Preview, Preprod and mainnet run it since their
 | Preprod | `Config.blockfrost('preprod', projectId)` | Supported |
 | Mainnet | `Config.blockfrost('mainnet', projectId)` | Configurable; not tested |
 
-Midday 0.8.1 uses Node.js 22.12+, `@midnightntwrk/midnight-js-*` 5.0.3, Compact runtime 0.21.0, Wallet SDK 2.0.1 (facade 5.0.1) and proof server 9.0.2. Use the final proof server URL because the HTTP provider rejects redirects. Existing Compact 0.36.0 builds still work. For new builds, run `pnpm exec fetch-compactc --version=0.36.1` followed by `pnpm compile:contracts`.
+Midday 0.9.0 uses Node.js 22.12+, `@midnightntwrk/midnight-js-*` 6.0.0, Compact.js 6.1.0, Compact runtime 0.22.0, Wallet SDK 2.0.1 (facade 5.0.1) and proof server 9.0.2. Use the final proof server URL because the HTTP provider rejects redirects. To rebuild the example contracts, run `pnpm exec fetch-compactc --version=0.37.0` followed by `pnpm compile:contracts`.
 
 **Consumer requirement** — Resolve a single copy of each Ledger 9 protocol package. Duplicate runtimes can break contract state decoding with `expected instance of StateValue`. If needed, pin the following versions in `pnpm-workspace.yaml` for pnpm 10+, or under `pnpm.overrides` in package.json for pnpm 9.
 
@@ -413,10 +413,16 @@ Midday 0.8.1 uses Node.js 22.12+, `@midnightntwrk/midnight-js-*` 5.0.3, Compact 
 overrides:
   "@midnightntwrk/ledger-v9": "1.0.2"
   "@midnightntwrk/onchain-runtime-v4": "4.0.2"
-  "@midnight-ntwrk/platform-js": "3.0.0"
+  "@midnightntwrk/platform-js": "4.0.0"
 ```
 
 Check with `pnpm why @midnightntwrk/onchain-runtime-v4`: exactly one version should appear.
+
+## Upgrading to 0.9
+
+- Recompile Ledger 9 contracts with Compact 0.37.0 and install `@midnight-ntwrk/compact-runtime@0.22.0`. Midnight.js 6 rejects 0.36.x artifacts. Keep a copy of the previous artifacts for rollback.
+- Compare each `keys/*.verifier` with the deployed version before switching clients. If a key changes, the contract's maintenance authority must update it first. Keep using Midday 0.8.1 with the old artifacts until then. See the [Midnight.js migration notes](https://docs.midnight.network/relnotes/midnight-js/midnight-js-6-0-0).
+- Serve the regenerated `compiler/`, `keys/` and `zkir/` directories together. The generated contracts still import the hyphenated `@midnight-ntwrk/compact-runtime` package.
 
 ## Upgrading to 0.8
 

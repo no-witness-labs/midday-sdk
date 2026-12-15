@@ -1,5 +1,11 @@
 # @no-witness-labs/midday-sdk
 
+## 0.9.0
+
+### Minor Changes
+
+- Move to Midnight.js 6.0.0, Compact.js 6.1.0, Platform JS 4.0.0 and Compact runtime 0.22.0. Rebuild Ledger 9 contracts with Compact 0.37.0 and compare verifier keys before switching clients. Keep Midday 0.8.1 and the previous artifacts for deployed contracts until any changed keys have been updated.
+
 ## 0.8.1
 
 ### Patch Changes

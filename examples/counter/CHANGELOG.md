@@ -1,5 +1,12 @@
 # @examples/counter
 
+## 0.0.20
+
+### Patch Changes
+
+- Updated dependencies
+  - @no-witness-labs/midday-sdk@0.9.0
+
 ## 0.0.19
 
 ### Patch Changes
