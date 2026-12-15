@@ -88,7 +88,7 @@ export default defineConfig({
   resolve: {
     // Ensure compact-js is loaded only once — it uses Symbol() (not Symbol.for())
     // for its internal TypeId, so dual instances cause "ctor" undefined errors.
-    dedupe: ['@midnight-ntwrk/compact-js'],
+    dedupe: ['@midnightntwrk/compact-js'],
   },
   server: {
     fs: {

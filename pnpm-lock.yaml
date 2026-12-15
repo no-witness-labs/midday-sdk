@@ -7,7 +7,7 @@ settings:
 overrides:
   '@midnightntwrk/ledger-v9': 1.0.2
   '@midnightntwrk/onchain-runtime-v4': 4.0.2
-  '@midnight-ntwrk/platform-js': 3.0.0
+  '@midnightntwrk/platform-js': 4.0.0
   effect: 3.22.1
 
 importers:
@@ -21,8 +21,8 @@ importers:
         specifier: ^0.75.0
         version: 0.75.5(effect@3.22.1)
       '@midnight-ntwrk/compact-runtime':
-        specifier: 0.21.0
-        version: 0.21.0
+        specifier: 0.22.0
+        version: 0.22.0
       '@midnightntwrk/dapp-connector-api':
         specifier: 4.1.0
         version: 4.1.0
@@ -30,32 +30,32 @@ importers:
         specifier: 1.0.2
         version: 1.0.2
       '@midnightntwrk/midnight-js-contracts':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-fetch-zk-config-provider':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-http-client-proof-provider':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-indexer-public-data-provider':
-        specifier: 5.0.3
-        version: 5.0.3(crossws@0.3.5)
+        specifier: 6.0.0
+        version: 6.0.0(crossws@0.3.5)
       '@midnightntwrk/midnight-js-level-private-state-provider':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-node-zk-config-provider':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-protocol':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-types':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/midnight-js-utils':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@midnightntwrk/onchain-runtime-v4':
         specifier: 4.0.2
         version: 4.0.2
@@ -112,8 +112,8 @@ importers:
         specifier: ^9.34.0
         version: 9.39.2
       '@midnightntwrk/midnight-js-compact':
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 6.0.0
+        version: 6.0.0
       '@types/dockerode':
         specifier: ^3.3.43
         version: 3.3.47
@@ -360,11 +360,6 @@ packages:
   '@ctrl/tinycolor@4.2.0':
     resolution: {integrity: sha512-kzyuwOAQnXJNLS9PSyrk0CWk35nWJW/zl/6KvnTBMFK65gm7U1/Z5BqjxeapjZCIhQcM/DsrEmcbRwDyXyXK4A==}
     engines: {node: '>=14'}
-
-  '@effect/platform@0.96.1':
-    resolution: {integrity: sha512-cjB1QZZYEP8JXCFNGvBLVi0T6YUBQTmOVEUA3SDbiQ6RUO+p6CE3eyD2vMWmrz5nE8yY5QSAuOV9v0boEcUv+A==}
-    peerDependencies:
-      effect: 3.22.1
 
   '@effect/platform@0.97.2':
     resolution: {integrity: sha512-fof9J+pId374/b1WAt0P1H8QmvulzpHTjS6SUHiG20U/sFjkBUS5vGMy1/XfdTAVKX1IY+Z87dFhi/RFDfgBPQ==}
@@ -1184,22 +1179,17 @@ packages:
   '@mdx-js/mdx@3.1.1':
     resolution: {integrity: sha512-f6ZO2ifpwAQIpzGWaBQT2TXxPv6z3RBzQKpVftEWN78Vl/YweF1uwussDx8ECAXVtr3Rs89fKyG9YlzUs9DyGQ==}
 
-  '@midnight-ntwrk/compact-js@3.0.2':
-    resolution: {integrity: sha512-QBngS83B/pg4qfh+AHMuQB8S7SFBvcTtCTPSvs9PsUngDT/LTv+BrVer9SR9F9k/bNd1IiXdrohdg0KHP4+kZg==}
-    deprecated: Moved to @midnightntwrk/compact-js. Install @midnightntwrk/compact-js instead; this package gets no further releases.
-
   '@midnight-ntwrk/compact-runtime@0.16.0':
     resolution: {integrity: sha512-UR8+MI5zol+gkne17ZZru8xmZNf11xMgQJkiLT9KWsF+QD8Wuz1WONaqQLL0RAZ2aN2XlRsBFd0ViKDVh8prFw==}
 
-  '@midnight-ntwrk/compact-runtime@0.21.0':
-    resolution: {integrity: sha512-M0tAjLul3nUhdAz8ZLV7BrNGR59Rg2l05pMOBwywPKlyJGqxsVhwB6+mpXXb6hnsgIJlwNQoezqLmaqnFM4S0g==}
+  '@midnight-ntwrk/compact-runtime@0.22.0':
+    resolution: {integrity: sha512-U8Sz0pPIAwzvslgYRp/u5oBemtsE1yp4YZVr0onIqKRFp9EuBD6CkTFmzf5JtFK7f8yM94pKRkuL3/kCx6NRDg==}
 
   '@midnight-ntwrk/onchain-runtime-v3@3.0.0':
     resolution: {integrity: sha512-HbFbUOsvgpEFy1OT0Ni2LMFk4jnMQS1em+H+Mof/B3DpnNKl0Lkx5QiulKOc6pyU4KPEagOqx4fYNyVXFwgZ7g==}
 
-  '@midnight-ntwrk/platform-js@3.0.0':
-    resolution: {integrity: sha512-cAOpmWURUELDKmcNf8/mZjDtxkqg6ShjV6v0KY7mmwMWkieDEERq/TRmK5cMJgUqMi6nCWjwLZqOmPB07B8Y4A==}
-    deprecated: Moved to @midnightntwrk/platform-js. Install @midnightntwrk/platform-js instead; this package gets no further releases.
+  '@midnightntwrk/compact-js@6.1.0':
+    resolution: {integrity: sha512-r4Lf0vg0ApGyvBKa5h5pHlHxJmh6T31iP6XNuW+Xq7/x+XsDAPo4ZSyxOp0Nrt08ob+vmbPIwYKnjMqh/ZjQXg==}
 
   '@midnightntwrk/dapp-connector-api@4.1.0':
     resolution: {integrity: sha512-Wzfg4FozTOCtGaOVZ8L8HHPWrN5WQHvJGm+ozbN3rkJuDOslmuDCpa1LCntJs1JLYu/FmF3hLfzJ9wEQJ155wQ==}
@@ -1210,49 +1200,52 @@ packages:
   '@midnightntwrk/ledger-v9@1.0.2':
     resolution: {integrity: sha512-rj4SBGSwFtNbVTi9GG+V7XV4FB5rm0pFiSAmQFamcubNHRChfSNzhCNbrDlOyoa3XLCrwldtcA9kU0Wd7D8JCg==}
 
-  '@midnightntwrk/midnight-js-compact@5.0.3':
-    resolution: {integrity: sha512-v7giUZ1mLVmPyy1qHRIjFKaJBt1rdMMXPtygZiJJGWUJutk0lyhw4SY5c/MqUlmhTqK0pX+JH1Ts4hkfmOWspQ==}
+  '@midnightntwrk/midnight-js-compact@6.0.0':
+    resolution: {integrity: sha512-po+Pb6EHNcFZwSQAyuJ+jhddejKCRd+s7lv2IMK4bOKIXn4bCg5od/a6KVa8fveB4AxDJ7macNx925kAmPza0Q==}
     engines: {node: '>=22.12'}
     hasBin: true
 
-  '@midnightntwrk/midnight-js-contracts@5.0.3':
-    resolution: {integrity: sha512-OSo1Tzo/FkjfmQKMqxVAhwjiLZUF2C8h/CWeMZ8OSs0nVSMQmOvDkyloRk68G+4d1zt18ZejnzzWo4wEwUPz1A==}
+  '@midnightntwrk/midnight-js-contracts@6.0.0':
+    resolution: {integrity: sha512-VrILjylEYdDxE2613eOZeF5VfnjlWmzGhznXlEu33KTN63lWnLhlCoqOdUiatPkPis5GuyObCwY4BN1FHabqHw==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-fetch-zk-config-provider@5.0.3':
-    resolution: {integrity: sha512-GqgPivTq/lK8pGlAzhJKAhVj5xvjqyUEIT5ZFuCfz+JNdAQZgcfg7CGv26wFgEBaeo3tqwhI5BH9BhKUXzExEg==}
+  '@midnightntwrk/midnight-js-fetch-zk-config-provider@6.0.0':
+    resolution: {integrity: sha512-wf39kNn2Izdmb6EO5XsGfKAOnq+Xf6jYdwpRWFP8O5ezMQlTBHlrB/Ih53FDvEXN9kJjKU4uxlT2K4P+We7WHw==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-http-client-proof-provider@5.0.3':
-    resolution: {integrity: sha512-omAXq+/9XekqfiRw1qm/mvv2+HqHFB3DhEmeDiWZimHUQgkUhBspGvPS2gfa/yohlpzbJSWnH4ace/FmurqTuA==}
+  '@midnightntwrk/midnight-js-http-client-proof-provider@6.0.0':
+    resolution: {integrity: sha512-GjzSBRjL6sfQh71Hke2or9fc+E1RJoPWzbO9rzGA/0PZL4496aYYOsgQ6o/I6O69tIiIkeZ8QR9H5m9o5LlixQ==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-indexer-public-data-provider@5.0.3':
-    resolution: {integrity: sha512-ra+J8nuSdCps/o4posONY/7zFOYr0jldqU/9nyWjEyJCtd/XJfeLNblVBT7QUgZC4PecsATkrZMWh1oF2z/5Jg==}
+  '@midnightntwrk/midnight-js-indexer-public-data-provider@6.0.0':
+    resolution: {integrity: sha512-UHKK9K919E5zYtjUa3zX37M+hG8AkbSsN+02Ckj8AwHAE+K9EiA1bVrRoNHEy49lDqH3Jxu/UaPv2wmdoopTeg==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-level-private-state-provider@5.0.3':
-    resolution: {integrity: sha512-XuIwSDSl1UNmcqdtJKxCgBUMqBxHJNstaTPDFEgQLTtQUZnR8/7MhlzBEL264LihzQthdmrZP/RmcJGcHj6YpA==}
+  '@midnightntwrk/midnight-js-level-private-state-provider@6.0.0':
+    resolution: {integrity: sha512-G8pFc8Ds616qtMjlApEYzLBWOb0hmVGQHPmT2IZj5QQbYSE4ZCNnsQHIrXPsBjdqmO116Ix75h5XKlWJ8tF1Zg==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-node-zk-config-provider@5.0.3':
-    resolution: {integrity: sha512-5L3Bph3cZtGbWlYlagOexKqvyz8TPsOjOUfKbvwYgdsQVXcTeP8fqTWc4+vhU2jlHtOU4y4tTnmE5aHN6kndBA==}
+  '@midnightntwrk/midnight-js-node-zk-config-provider@6.0.0':
+    resolution: {integrity: sha512-PfRnxsz8nkjAyso/B0TT0H7VvA4aL/3w6C27JJiXGGwTF4cbcBRItywUcNiAwRJvhGMEr2UGJVnoH767TQCd9w==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-protocol@5.0.3':
-    resolution: {integrity: sha512-+N5g98LB3cVavGuwzIBTPBONeqBcsLCDH6VM/cvvT6KivlQPaKBDUzA3bhClNv1bh4C1kCo7U6F3ZMyqO41FnQ==}
+  '@midnightntwrk/midnight-js-protocol@6.0.0':
+    resolution: {integrity: sha512-BABI6Rd08GCSPTbe7MPW4bFB9Jy3WmWxe8rM8v9mLT+mSxAVybSK47mZnjKg1V629BsvXC7WO1CQ/he3d3H88w==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-types@5.0.3':
-    resolution: {integrity: sha512-R/HNf5BJ6/dhLADasMDywOXTdI4OH6IktB9XPRav/i2K7IlNp7+rshO9wWaLa/bilGwgEZiP4BgglLgDl1HXsQ==}
+  '@midnightntwrk/midnight-js-types@6.0.0':
+    resolution: {integrity: sha512-TQ64DQzb6qUD3aTfKtjggiJU1qlA+wens0AthPtx2FUpflVSYjG4ia6+gbcWfvywbZuUERkfuv5E2ckl8rHQXg==}
     engines: {node: '>=22.12'}
 
-  '@midnightntwrk/midnight-js-utils@5.0.3':
-    resolution: {integrity: sha512-cYL4cDk6tV3oBRGlIezYkvH2mjVTX0eS4MATjoy1y/hlYFUHs12SdUejr4Tkqj/MZbBGWGLqcHit+UPkAXFCcw==}
+  '@midnightntwrk/midnight-js-utils@6.0.0':
+    resolution: {integrity: sha512-j7zFbsldjQtma6k2ei/+uCzhHlw/07N/OqrRev4vFN3JnjzXY2w6AAZCtsH5d6XXD41Rbh5qLPp61DrAYmTvNA==}
     engines: {node: '>=22.12'}
 
   '@midnightntwrk/onchain-runtime-v4@4.0.2':
     resolution: {integrity: sha512-Y5IcEZjr3LvQbQSGaiZsaVjGtHSLWS5rF9HsYZnjKDmbPxmW3XzjvHrHOkKxVKLmNohb8NPUrFTx1USwsE7jWw==}
+
+  '@midnightntwrk/platform-js@4.0.0':
+    resolution: {integrity: sha512-1J4E0yFD7elYSfjudMOYtgQILN/3d4B4QtluzJaAB2RaA5K/8mirgl4G7ApNAAEJodpFsDFheggJsWs1HM0M/w==}
 
   '@midnightntwrk/wallet-sdk-abstractions@3.0.0':
     resolution: {integrity: sha512-DuIfG3Ys8db/rEp5BsUnKBaS43pxL8numP+7h01G+rJtSLz0TkscOb3OitVzJWNGigZVCkYf76blvd0z+pwr4A==}
@@ -5255,13 +5248,6 @@ snapshots:
 
   '@ctrl/tinycolor@4.2.0': {}
 
-  '@effect/platform@0.96.1(effect@3.22.1)':
-    dependencies:
-      effect: 3.22.1
-      find-my-way-ts: 0.1.6
-      msgpackr: 1.11.10
-      multipasta: 0.2.9
-
   '@effect/platform@0.97.2(effect@3.22.1)':
     dependencies:
       effect: 3.22.1
@@ -5846,26 +5832,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@midnight-ntwrk/compact-js@3.0.2':
-    dependencies:
-      '@effect/platform': 0.97.2(effect@3.22.1)
-      '@midnight-ntwrk/compact-runtime': 0.21.0
-      '@midnight-ntwrk/platform-js': 3.0.0
-      '@midnightntwrk/ledger-v8': 8.1.3
-      '@midnightntwrk/ledger-v9': 1.0.2
-      '@midnightntwrk/onchain-runtime-v4': 4.0.2
-      '@noble/hashes': 2.4.0
-      compact-runtime-ledger8: '@midnight-ntwrk/compact-runtime@0.16.0'
-      effect: 3.22.1
-      tslib: 2.8.1
-
   '@midnight-ntwrk/compact-runtime@0.16.0':
     dependencies:
       '@midnight-ntwrk/onchain-runtime-v3': 3.0.0
       '@types/object-inspect': 1.13.0
       object-inspect: 1.13.4
 
-  '@midnight-ntwrk/compact-runtime@0.21.0':
+  '@midnight-ntwrk/compact-runtime@0.22.0':
     dependencies:
       '@midnightntwrk/onchain-runtime-v4': 4.0.2
       '@noble/curves': 2.4.0
@@ -5875,9 +5848,16 @@ snapshots:
 
   '@midnight-ntwrk/onchain-runtime-v3@3.0.0': {}
 
-  '@midnight-ntwrk/platform-js@3.0.0':
+  '@midnightntwrk/compact-js@6.1.0':
     dependencies:
-      '@effect/platform': 0.96.1(effect@3.22.1)
+      '@effect/platform': 0.97.2(effect@3.22.1)
+      '@midnight-ntwrk/compact-runtime': 0.22.0
+      '@midnightntwrk/ledger-v8': 8.1.3
+      '@midnightntwrk/ledger-v9': 1.0.2
+      '@midnightntwrk/onchain-runtime-v4': 4.0.2
+      '@midnightntwrk/platform-js': 4.0.0
+      '@noble/hashes': 2.4.0
+      compact-runtime-ledger8: '@midnight-ntwrk/compact-runtime@0.16.0'
       effect: 3.22.1
       tslib: 2.8.1
 
@@ -5887,41 +5867,41 @@ snapshots:
 
   '@midnightntwrk/ledger-v9@1.0.2': {}
 
-  '@midnightntwrk/midnight-js-compact@5.0.3':
+  '@midnightntwrk/midnight-js-compact@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-utils': 6.0.0
 
-  '@midnightntwrk/midnight-js-contracts@5.0.3':
+  '@midnightntwrk/midnight-js-contracts@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
-      '@midnightntwrk/midnight-js-types': 5.0.3
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
+      '@midnightntwrk/midnight-js-types': 6.0.0
+      '@midnightntwrk/midnight-js-utils': 6.0.0
       effect: 3.22.1
 
-  '@midnightntwrk/midnight-js-fetch-zk-config-provider@5.0.3':
+  '@midnightntwrk/midnight-js-fetch-zk-config-provider@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-types': 5.0.3
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-types': 6.0.0
+      '@midnightntwrk/midnight-js-utils': 6.0.0
       cross-fetch: 4.1.0
     transitivePeerDependencies:
       - encoding
 
-  '@midnightntwrk/midnight-js-http-client-proof-provider@5.0.3':
+  '@midnightntwrk/midnight-js-http-client-proof-provider@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
-      '@midnightntwrk/midnight-js-types': 5.0.3
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
+      '@midnightntwrk/midnight-js-types': 6.0.0
+      '@midnightntwrk/midnight-js-utils': 6.0.0
       cross-fetch: 4.1.0
     transitivePeerDependencies:
       - encoding
 
-  '@midnightntwrk/midnight-js-indexer-public-data-provider@5.0.3(crossws@0.3.5)':
+  '@midnightntwrk/midnight-js-indexer-public-data-provider@6.0.0(crossws@0.3.5)':
     dependencies:
       '@apollo/client': 4.3.8(graphql-ws@6.5.0(crossws@0.3.5)(graphql@17.1.0)(ws@8.23.2))(graphql@17.1.0)(rxjs@7.8.2)
       '@graphql-typed-document-node/core': 3.2.0(graphql@17.1.0)
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
-      '@midnightntwrk/midnight-js-types': 5.0.3
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
+      '@midnightntwrk/midnight-js-types': 6.0.0
+      '@midnightntwrk/midnight-js-utils': 6.0.0
       buffer: 6.0.3
       cross-fetch: 4.1.0
       graphql: 17.1.0
@@ -5939,11 +5919,11 @@ snapshots:
       - subscriptions-transport-ws
       - utf-8-validate
 
-  '@midnightntwrk/midnight-js-level-private-state-provider@5.0.3':
+  '@midnightntwrk/midnight-js-level-private-state-provider@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
-      '@midnightntwrk/midnight-js-types': 5.0.3
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
+      '@midnightntwrk/midnight-js-types': 6.0.0
+      '@midnightntwrk/midnight-js-utils': 6.0.0
       '@noble/ciphers': 2.4.0
       '@noble/hashes': 2.4.0
       abstract-level: 3.1.1
@@ -5951,39 +5931,45 @@ snapshots:
       level: 10.0.0
       superjson: 2.2.6
 
-  '@midnightntwrk/midnight-js-node-zk-config-provider@5.0.3':
+  '@midnightntwrk/midnight-js-node-zk-config-provider@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
-      '@midnightntwrk/midnight-js-types': 5.0.3
-      '@midnightntwrk/midnight-js-utils': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
+      '@midnightntwrk/midnight-js-types': 6.0.0
+      '@midnightntwrk/midnight-js-utils': 6.0.0
 
-  '@midnightntwrk/midnight-js-protocol@5.0.3':
+  '@midnightntwrk/midnight-js-protocol@6.0.0':
     dependencies:
-      '@midnight-ntwrk/compact-js': 3.0.2
-      '@midnight-ntwrk/compact-runtime': 0.21.0
+      '@midnight-ntwrk/compact-runtime': 0.22.0
       '@midnight-ntwrk/onchain-runtime-v3': 3.0.0
-      '@midnight-ntwrk/platform-js': 3.0.0
+      '@midnightntwrk/compact-js': 6.1.0
       '@midnightntwrk/ledger-v8': 8.1.3
       '@midnightntwrk/ledger-v9': 1.0.2
       '@midnightntwrk/onchain-runtime-v4': 4.0.2
+      '@midnightntwrk/platform-js': 4.0.0
       compact-runtime-ledger8: '@midnight-ntwrk/compact-runtime@0.16.0'
       effect: 3.22.1
 
-  '@midnightntwrk/midnight-js-types@5.0.3':
+  '@midnightntwrk/midnight-js-types@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
       effect: 3.22.1
       pino: 10.4.0
       rxjs: 7.8.2
 
-  '@midnightntwrk/midnight-js-utils@5.0.3':
+  '@midnightntwrk/midnight-js-utils@6.0.0':
     dependencies:
-      '@midnightntwrk/midnight-js-protocol': 5.0.3
-      '@midnightntwrk/midnight-js-types': 5.0.3
+      '@midnightntwrk/midnight-js-protocol': 6.0.0
+      '@midnightntwrk/midnight-js-types': 6.0.0
       '@midnightntwrk/wallet-sdk-address-format': 4.0.1
       '@noble/hashes': 2.4.0
 
   '@midnightntwrk/onchain-runtime-v4@4.0.2': {}
+
+  '@midnightntwrk/platform-js@4.0.0':
+    dependencies:
+      '@effect/platform': 0.97.2(effect@3.22.1)
+      effect: 3.22.1
+      tslib: 2.8.1
 
   '@midnightntwrk/wallet-sdk-abstractions@3.0.0':
     dependencies:

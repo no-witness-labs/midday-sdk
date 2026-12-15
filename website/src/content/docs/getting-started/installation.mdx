@@ -32,10 +32,10 @@ import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 ## Peer Dependencies
 
-Use Compact 0.36.1 for new contracts. Existing Compact 0.36.0 builds also work. The contract and SDK must share the same runtime. Install both peers and add `effect` if you use the Effect API directly.
+Midday 0.9 requires Compact 0.37.0. Recompile 0.36.x contracts and compare their verifier keys with the deployed keys before switching clients. The contract and SDK must share the same runtime. Install both peers and add `effect` if you use the Effect API directly.
 
 ```bash
-pnpm add @midnight-ntwrk/compact-runtime@0.21.0 @midnightntwrk/onchain-runtime-v4@4.0.2
+pnpm add @midnight-ntwrk/compact-runtime@0.22.0 @midnightntwrk/onchain-runtime-v4@4.0.2
 ```
 
 Use `pnpm why @midnightntwrk/onchain-runtime-v4` and `pnpm why @midnightntwrk/ledger-v9` to check for duplicate versions. Multiple copies can cause `expected instance of StateValue` when decoding contract state. If needed, set these overrides in `pnpm-workspace.yaml` for pnpm 10+.
@@ -44,7 +44,7 @@ Use `pnpm why @midnightntwrk/onchain-runtime-v4` and `pnpm why @midnightntwrk/le
 overrides:
   "@midnightntwrk/ledger-v9": "1.0.2"
   "@midnightntwrk/onchain-runtime-v4": "4.0.2"
-  "@midnight-ntwrk/platform-js": "3.0.0"
+  "@midnightntwrk/platform-js": "4.0.0"
 ```
 
 ## TypeScript Configuration
